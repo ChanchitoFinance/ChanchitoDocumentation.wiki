@@ -61,19 +61,25 @@
 ## Project
 
 ### Phase 1: MVP Scope
-
-*
+* Initial development of on-the-go interfaces and functionality.
+* User accounts with default products and categories that users can save.
+* Deploy and validate core functionality.
+* Collect user feedback, fix bugs, document findings, and plan the next increment.
 
 ### Tools & Stack:
 
 * **Frontend**: Flutter (cross-platform mobile)
-* **Backend**: _
-* **Database**: _
+* **Backend**: C# (.NET)
+* **Database**: SQLite
 * **CI/CD**: GitHub Actions
 
 ### Milestones:
-
-*
+* Week 1-2: UI layout and mobile navigation flows.
+* Week 3-4: Backend endpoints for user accounts, categories, and products.
+* Week 5: SQLite integration and local testing.
+* Week 6: First deployment and QA pass.
+* Week 7: Feedback collection and prioritization.
+* Week 8: Bug fixing, documentation, and learning sprint.
 
 ### Success Metrics:
 
