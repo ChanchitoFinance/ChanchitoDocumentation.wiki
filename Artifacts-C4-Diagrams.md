@@ -51,3 +51,6 @@ Hence:
 * SQLite is easy to use, fast, and ideal for MVP.
 * Modular backend lets us replace, scale, or refactor parts without rewriting the core.
 * Email is done via Gmail SMTP to stay simple and focused.
+
+
+Enter the diagrams [here](https://miro.com/welcomeonboard/Q2x5dE5UVXNjd0FmUjAvOHZHWWRONzV1cW5USThzVGh2dXQ3WE0vbUxaYVB6bitCZW5LK0VWNXFWbHI3ZG96bGQzNnFSa2xCQk5SOTROU1RHSkZaVkhnRVgybGVKRlNHcS9VS3JnNHNoM0dlTjZiSkFmcW1pQUVLYm9ZOEhRdnhQdGo1ZEV3bUdPQWRZUHQzSGl6V2NBPT0hdjE=?share_link_id=256739994187)
