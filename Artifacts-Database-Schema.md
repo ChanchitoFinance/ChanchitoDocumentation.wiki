@@ -63,13 +63,21 @@ CREATE TABLE product_prices (
 CREATE TABLE transactions (
     id TEXT PRIMARY KEY,
     user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
-    product_id TEXT NOT NULL REFERENCES products(id),
-    quantity DECIMAL(10, 3) NOT NULL,
-    unit_price DECIMAL(15, 4) NOT NULL,
-    total_amount DECIMAL(15, 4),
     currency VARCHAR(3) NOT NULL,
     transaction_date TIMESTAMP NOT NULL,
     notes TEXT,
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP
+);
+
+
+CREATE TABLE transaction_items (
+    id TEXT PRIMARY KEY,
+    transaction_id TEXT NOT NULL REFERENCES transactions(id) ON DELETE CASCADE,
+    product_id TEXT NOT NULL REFERENCES products(id),
+    quantity DECIMAL(10, 3) NOT NULL,
+    unit_price DECIMAL(15, 4) NOT NULL,
+    total_amount DECIMAL(15, 4) GENERATED ALWAYS AS (quantity * unit_price) STORED,
     created_at TIMESTAMP NOT NULL,
     updated_at TIMESTAMP
 );
