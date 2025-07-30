@@ -55,8 +55,8 @@ CREATE TABLE product_prices (
     location VARCHAR(200),
     source VARCHAR(100),
     is_active BOOLEAN NOT NULL,
-    collected_at TIMESTAMP NOT NULL,
-    created_at TIMESTAMP NOT NULL
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP
 );
 
 -- TRANSACTIONS
