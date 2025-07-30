@@ -2,61 +2,75 @@
 -- USERS
 CREATE TABLE users (
     id TEXT PRIMARY KEY,
-    full_name TEXT NOT NULL,
-    email TEXT UNIQUE NOT NULL,
-    password_hash TEXT NOT NULL,
-    created_at TEXT NOT NULL
+    username VARCHAR(50) NOT NULL,
+    first_name VARCHAR(100) NOT NULL,
+    last_name VARCHAR(100) NOT NULL,
+    email VARCHAR(255) UNIQUE NOT NULL,
+    password_hash VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP
 );
 
 -- CATEGORIES (Main Category)
 CREATE TABLE categories (
     id TEXT PRIMARY KEY,
-    owner_type TEXT NOT NULL CHECK (owner_type IN ('system', 'user')),
+    owner_type VARCHAR(10) NOT NULL CHECK (owner_type IN ('system', 'user')),
     owner_id TEXT, -- nullable if system-owned
-    name TEXT NOT NULL,
-    icon TEXT,
-    created_at TEXT NOT NULL
+    name VARCHAR(100) NOT NULL,
+    icon VARCHAR(50),
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP
 );
 
--- SUBCATEGORIES (optional classification under a category)
+-- SUBCATEGORIES
 CREATE TABLE subcategories (
     id TEXT PRIMARY KEY,
     category_id TEXT NOT NULL REFERENCES categories(id) ON DELETE CASCADE,
-    name TEXT NOT NULL,
-    icon TEXT,
-    created_at TEXT NOT NULL
+    name VARCHAR(100) NOT NULL,
+    icon VARCHAR(50),
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP
 );
 
--- PRODUCTS (with optional subcategory and category)
+-- PRODUCTS
 CREATE TABLE products (
     id TEXT PRIMARY KEY,
-    owner_type TEXT NOT NULL CHECK (owner_type IN ('system', 'user')),
-    owner_id TEXT, -- nullable if system-owned
+    owner_type VARCHAR(10) NOT NULL CHECK (owner_type IN ('system', 'user')),
+    owner_id TEXT,
     category_id TEXT REFERENCES categories(id),
     subcategory_id TEXT REFERENCES subcategories(id),
-    name TEXT NOT NULL,
+    name VARCHAR(200) NOT NULL,
     description TEXT,
-    created_at TEXT NOT NULL
+    is_active BOOLEAN NOT NULL,
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP
 );
 
--- REFERENTIAL PRICES for a product (can have multiple per product)
+-- PRODUCT PRICES
 CREATE TABLE product_prices (
     id TEXT PRIMARY KEY,
     product_id TEXT NOT NULL REFERENCES products(id) ON DELETE CASCADE,
-    price REAL NOT NULL,
-    currency TEXT NOT NULL, -- e.g., 'USD', 'BOB'
-    location TEXT, -- optional (e.g., 'Bolivia, La Paz')
-    source TEXT, -- optional (e.g., 'INDEC', 'local market')
-    collected_at TEXT NOT NULL
+    price DECIMAL(15, 4) NOT NULL,
+    currency VARCHAR(3) NOT NULL, -- e.g., 'USD'
+    location VARCHAR(200),
+    source VARCHAR(100),
+    is_active BOOLEAN NOT NULL,
+    collected_at TIMESTAMP NOT NULL,
+    created_at TIMESTAMP NOT NULL
 );
 
--- TRANSACTIONS (user tracks usage/purchase of product)
+-- TRANSACTIONS
 CREATE TABLE transactions (
     id TEXT PRIMARY KEY,
     user_id TEXT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
     product_id TEXT NOT NULL REFERENCES products(id),
-    quantity REAL NOT NULL,
-    total_amount REAL, -- optional: user input or calculated
-    created_at TEXT NOT NULL
+    quantity DECIMAL(10, 3) NOT NULL,
+    unit_price DECIMAL(15, 4) NOT NULL,
+    total_amount DECIMAL(15, 4),
+    currency VARCHAR(3) NOT NULL,
+    transaction_date TIMESTAMP NOT NULL,
+    notes TEXT,
+    created_at TIMESTAMP NOT NULL,
+    updated_at TIMESTAMP
 );
 ```
