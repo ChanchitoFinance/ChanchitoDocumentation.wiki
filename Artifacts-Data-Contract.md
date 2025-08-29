@@ -1,4 +1,3 @@
-```yaml
 openapi: 3.0.1
 info:
   title: Chanchito API
@@ -10,20 +9,7 @@ servers:
 
 paths:
 
-  /auth/login:
-    post:
-      summary: Login user
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/LoginRequest'
-      responses:
-        '200':
-          description: Successful login
-
-  /auth/login/social:
+  /auth/login/:
     post:
       summary: Login with a social account (Google or Facebook)
       requestBody:
@@ -35,19 +21,6 @@ paths:
       responses:
         '200':
           description: Successful social login
-          
-  /auth/register:
-    post:
-      summary: Register a new user
-      requestBody:
-        required: true
-        content:
-          application/json:
-            schema:
-              $ref: '#/components/schemas/RegisterRequest'
-      responses:
-        '201':
-          description: User registered
 
   /expenses:
     post:
@@ -370,4 +343,3 @@ components:
         email:
           type: string
       required: [id, message, date, email]
-```
