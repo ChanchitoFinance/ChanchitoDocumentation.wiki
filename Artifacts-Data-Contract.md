@@ -1,3 +1,4 @@
+```yaml
 openapi: 3.0.3
 info:
   title: Chanchito API
@@ -17,7 +18,6 @@ security:
 
 tags:
   - name: Auth
-  - name: Users
   - name: Categories
   - name: Products
   - name: Expenses
@@ -45,19 +45,6 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/Error"
-
-  /me:
-    get:
-      tags: [Users]
-      summary: Get current user profile
-      responses:
-        "200":
-          description: Current user
-          content:
-            application/json:
-              schema:
-                $ref: "#/components/schemas/User"
-        "401": { $ref: "#/components/responses/Unauthorized" }
 
   /categories:
     get:
@@ -677,3 +664,5 @@ components:
           items: { $ref: "#/components/schemas/Expense" }
         meta: { $ref: "#/components/schemas/PagedMeta" }
       required: [data, meta]
+
+```
