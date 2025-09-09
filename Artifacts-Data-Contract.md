@@ -18,6 +18,7 @@ security:
 
 tags:
   - name: Auth
+  - name: Users
   - name: Categories
   - name: Products
   - name: Expenses
@@ -31,6 +32,7 @@ paths:
       description: >
         Accepts a Google ID token in the `Authorization` header (Bearer token).
         The backend verifies the token with Google and returns the app's own tokens.
+        NOTE: This endpoint returns tokens only; retrieve the current user's profile at `GET /users/me`.
       security: []   # public – client sends Google ID token in Authorization header
       responses:
         "200":
@@ -46,6 +48,47 @@ paths:
               schema:
                 $ref: "#/components/schemas/Error"
 
+  /users/me:
+    get:
+      tags: [Users]
+      summary: Get current user's profile
+      responses:
+        "200":
+          description: Current user profile
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    patch:
+      tags: [Users]
+      summary: Update current user's profile (email only)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/UpdateUserRequest"
+      responses:
+        "200":
+          description: Updated user profile
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/User"
+        "422": { $ref: "#/components/responses/UnprocessableEntity" }
+        "401": { $ref: "#/components/responses/Unauthorized" }
+    delete:
+      tags: [Users]
+      summary: Delete current user's account
+      description: >
+        Irreversibly deletes the user's account and associated personal data according to
+        retention policies. Requires re-authentication if applicable.
+      responses:
+        "204":
+          description: Account deleted (no content)
+        "401": { $ref: "#/components/responses/Unauthorized" }
+
   /categories:
     get:
       tags: [Categories]
@@ -59,7 +102,8 @@ paths:
           content:
             application/json:
               schema:
-                $ref: "#/components/schemas/NestedCategoryList"
+                type: array
+                items: { $ref: "#/components/schemas/NestedCategory" }
     post:
       tags: [Categories]
       summary: Create category (optionally as a child of another)
@@ -412,21 +456,28 @@ components:
 
     AuthResponse:
       type: object
+      description: Tokens for authenticated access. Retrieve the user via `GET /users/me`.
       properties:
         accessToken: { type: string, description: "JWT for API access" }
         refreshToken: { type: string, description: "JWT/opaque token to refresh access" }
-        user:
-          $ref: "#/components/schemas/User"
-      required: [accessToken, refreshToken, user]
+      required: [accessToken, refreshToken]
 
     User:
       type: object
+      description: Minimal user representation.
       properties:
         id: { type: string, format: uuid }
-        fullName: { type: string }
         email: { type: string, format: email }
-        createdAt: { type: string, format: date-time }
-      required: [id, fullName, email, createdAt]
+      required: [id, email]
+
+    UpdateUserRequest:
+      type: object
+      description: Only the email can be updated.
+      properties:
+        email:
+          type: string
+          format: email
+      required: [email]
 
     # --- Categories (nested for reads; parentId only in write models) ---
     Category:
@@ -458,14 +509,6 @@ components:
           items: { $ref: "#/components/schemas/NestedCategory" }
       required: [id, name, ownerType, createdAt, children]
 
-    NestedCategoryList:
-      type: object
-      properties:
-        data:
-          type: array
-          items: { $ref: "#/components/schemas/NestedCategory" }
-      required: [data]
-
     CreateCategoryRequest:
       type: object
       properties:
@@ -489,7 +532,7 @@ components:
           nullable: true
           description: Move under a different parent (null to promote to root)
 
-    # --- Products (unit removed from all schemas) ---
+    # --- Products ---
     Product:
       type: object
       properties:
@@ -506,7 +549,6 @@ components:
         createdAt: { type: string, format: date-time }
       required: [id, name, categoryId, ownerType, isActive, createdAt]
 
-    # Write model for prices embedded in product create/update
     ProductPriceWrite:
       type: object
       description: >
@@ -596,13 +638,13 @@ components:
     PagedProduct:
       type: object
       properties:
-        data:
+        items:
           type: array
           items: { $ref: "#/components/schemas/Product" }
         meta: { $ref: "#/components/schemas/PagedMeta" }
-      required: [data, meta]
+      required: [items, meta]
 
-    # --- Expenses (totals removed from all schemas) ---
+    # --- Expenses ---
     Expense:
       type: object
       properties:
@@ -659,10 +701,10 @@ components:
     PagedExpense:
       type: object
       properties:
-        data:
+        items:
           type: array
           items: { $ref: "#/components/schemas/Expense" }
         meta: { $ref: "#/components/schemas/PagedMeta" }
-      required: [data, meta]
+      required: [items, meta]
 
 ```
