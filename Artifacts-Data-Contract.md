@@ -513,14 +513,12 @@ components:
       type: object
       properties:
         name: { type: string }
-        ownerType: { type: string, enum: [system, user], default: user }
-        ownerId: { type: string, format: uuid, nullable: true }
         parentId:
           type: string
           format: uuid
           nullable: true
           description: Optional when creating a subcategory
-      required: [name, ownerType]
+      required: [name]
 
     UpdateCategoryRequest:
       type: object
