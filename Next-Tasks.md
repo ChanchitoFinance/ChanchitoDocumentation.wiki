@@ -187,3 +187,53 @@
   * [ ] Metrics & Data Sources
   * [ ] Results Summary
   * [ ] Decision (Recycle / Discard / Renew)
+
+
+# 5) C.R.A.F.T.E.D
+
+## 1) Templates & Governance
+
+* [ ] Create a **CRAFTED prompt template** (Markdown) with sections:
+
+  * [ ] `<context>` (links, diffs, stack traces, config)
+  * [ ] `<role>`
+  * [ ] `<action>`
+  * [ ] `<format>`
+  * [ ] `<tone>`
+  * [ ] `<examples>`
+  * [ ] `<definition_of_done>`
+* [ ] Add **Prompt DOs/DON’Ts** (data minimization, no secrets, cite sources).
+* [ ] Publish in `/docs/ai/CRAFTED-guide.md` and a **Notion** page.
+* [ ] Add a **“Prompt of the Week”** space with great internal examples.
+
+## 2) Workflow Integration
+
+* [ ] Add **PR template** section: “Used CRAFTED? Link prompt + response”.
+* [ ] Add **Issue template** section for AI help (bug triage, refactor, tests).
+* [ ] Add **Commit hook** (optional, soft warning) to check PR body for CRAFTED link.
+* [ ] Add **CODEOWNERS** for `/docs/ai/*` (AI Champions review).
+
+## 3) Tooling & Context Plumbing
+
+* [ ] IDE snippets for **VS Code/JetBrains**: `CRAFTED.md` auto-insert.
+* [ ] One-click context collectors (scripts or CLI):
+
+  * [ ] `git diff --name-only` + target file snippets
+  * [ ] Last CI error log excerpt
+  * [ ] package.json/Dockerfile/tsconfig excerpts
+* [ ] Redaction step: scrub **secrets/PII** before sending context.
+* [ ] Standard **output formats** (code-only, JSON spec, Markdown report).
+
+
+## 4) Use-Case Playbooks (prebuilt prompts)
+
+* [ ] **Bug triage**: context = stack trace + failing test; action = root-cause + fix plan.
+* [ ] **Refactor**: context = file + style guide; action = propose diff + risks.
+* [ ] **Unit tests**: action = generate edge cases (empty, nulls, perf).
+* [ ] **API review**: action = contract check + breaking change analysis.
+* [ ] **Security**: IAM/S3 policy audit (role = cloud security engineer).
+* [ ] **Performance**: hotspot analysis + O(n)→O(n log n) rewrite plan.
+* [ ] **Docs**: generate README/change log from diff.
+* [ ] **Conventional commits**: natural language → normalized commit.
+
+
