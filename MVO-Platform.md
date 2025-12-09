@@ -207,6 +207,7 @@ Interactions:
 ### **5.1.1 Dual Feed Structure**
 
 **A. Explore Feed (TikTok/Tinder-like)**
+<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/7c180adb-af1f-43f4-bdee-adba04854519" />
 
 * Infinite vertical feed
 * Swipe right/left for fast validation
@@ -215,6 +216,7 @@ Interactions:
 * Quick dopamine-driven participation
 
 **B. For U Feed (Facebook-like contextualized list)**
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/1b6201fb-763e-4476-91f1-a6c4c95cd8ff" />
 
 * Shows all ideas the user interacted with
 * Includes personalized mix of categories, companies, and creators
@@ -230,6 +232,7 @@ Interactions:
 ---
 
 ### **5.1.3 Minimalist UI**
+![WhatsApp Image 2025-12-07 at 16 49 22_b715fdc8](https://github.com/user-attachments/assets/d4507d0f-bed5-469e-81b7-9ddb6f16d920)
 
 Designed to ensure frictionless participation and clarity at all user skill levels.
 
