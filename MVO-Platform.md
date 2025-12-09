@@ -29,11 +29,6 @@ The long-term product vision includes:
 **New elements added in this revision** include refined **UI/UX architecture**, functional enhancements (vote frameworks, shareability, team posting), and an extensive **metrics framework** for clarity, demand measurement, payment intent, and feed dynamics.
 
 ---
-Below is the **rewritten Section 2: Background and Problem Space**, now containing **all the content previously in Section 6 (Market Analysis Summary)** and **a full competitive-analysis summary derived from the PDF you uploaded**, including explicit acknowledgment of **all dimensions researched per product**.
-
-Everything is now consolidated into a single, powerful, comprehensive section.
-
----
 
 # **2. Background and Problem Space**
 
@@ -76,6 +71,8 @@ Our platform proposes to unify these domains while also improving them through p
 ---
 
 ## **A. Kern.al – Community Startup Ideation Hub**
+<img width="1855" height="730" alt="image" src="https://github.com/user-attachments/assets/9329f8c9-7abb-4029-8510-954be32a090d" />
+
 **What it does well:**
 
 * Public idea sharing
@@ -96,6 +93,7 @@ Our platform proposes to unify these domains while also improving them through p
 ---
 
 ## **B. Canny – Customer Feedback & Roadmapping Tool**
+<img width="1918" height="794" alt="image" src="https://github.com/user-attachments/assets/142f2cb1-0ddd-41e5-ada0-ac359a5d65cb" />
 
 **Dimensions analyzed:**
 **What it does well:**
@@ -116,6 +114,8 @@ Our platform proposes to unify these domains while also improving them through p
 ---
 
 ## **C. UserVoice – Enterprise Feedback & Prioritization Engine**
+<img width="1893" height="797" alt="image" src="https://github.com/user-attachments/assets/181baa3c-a4a6-493f-b172-815775b99dd3" />
+
 **What it does well:**
 
 * Enterprise-grade prioritization
@@ -135,6 +135,8 @@ Our platform proposes to unify these domains while also improving them through p
 ---
 
 ## **D. PickFu – Rapid A/B Preference Testing**
+<img width="1897" height="799" alt="image" src="https://github.com/user-attachments/assets/adcef6ad-4af9-4794-803f-87975e32aaa3" />
+
 **What it does well:**
 
 * Extremely fast preference testing
@@ -154,6 +156,8 @@ Our platform proposes to unify these domains while also improving them through p
 ---
 
 ## **E. IdeaCheck – Guided Idea Validation Service**
+<img width="1842" height="805" alt="image" src="https://github.com/user-attachments/assets/97372cf5-2169-40d3-b2fa-de1d2426e520" />
+
 **What it does well:**
 
 * Structured reports
@@ -172,6 +176,8 @@ Our platform proposes to unify these domains while also improving them through p
 ---
 
 ## **F. BetaTesting – Long-Form Product Testing with Panels**
+<img width="1872" height="782" alt="image" src="https://github.com/user-attachments/assets/4383b087-ceae-4826-a7ac-248547ecfe36" />
+
 **What it does well:**
 
 * Deep product testing
@@ -189,6 +195,8 @@ Our platform proposes to unify these domains while also improving them through p
 ---
 
 ## **G. UserTesting – Video-Based UX Research**
+<img width="1886" height="795" alt="image" src="https://github.com/user-attachments/assets/9ed56f5b-c6f3-4777-a41d-6d7965da874b" />
+
 **What it does well:**
 
 * Deep usability testing
@@ -206,7 +214,7 @@ Our platform proposes to unify these domains while also improving them through p
 
 # **2.2 Summary of All Competitor Dimensions Evaluated**
 
-Across the PDF, competitors were analyzed along these dimensions:
+Competitors were analyzed along these dimensions:
 
 ### **1. Core functionality**
 
