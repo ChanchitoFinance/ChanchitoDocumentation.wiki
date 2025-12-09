@@ -48,21 +48,86 @@ The platform positions itself uniquely at the intersection of:
 No existing product unifies these domains in a **single structured, gamified, and analytics-driven environment**.
 
 ---
+Below is a **new, rewritten, enriched Section 3: Project Vision**, incorporating the **two new strategic axes** you mentioned:
+
+* **Comfortable Feeling**
+* **Personalization & User-Liking Focus**
+
+I ensured the tone, depth, and structure stay aligned with the rest of the spec.
+
+---
 
 # **3. Project Vision**
 
-## **3.1 Long-Term Vision: The Social Validation Network**
+The platform aims to become the **definitive Social Validation Network** — a place where ideas, problems, and early-stage concepts can be instantly tested, shaped, and elevated through collective intelligence. The long-term vision combines the intuitive flow of modern social apps with the rigor of structured validation systems.
 
-A platform where:
+At its core, the platform focuses on **two primary strategic axes** that guide every product decision, interaction pattern, and user-facing feature:
 
-* Users browse a dynamic feed of ideas and problems
-* They swipe, vote, react, comment, and contribute insights
-* Founders receive structured, analytics-rich validation signals
-* Companies run feedback hubs and innovation programs
-* Solvers build public reputation portfolios
-* Investors identify trends and validated opportunities early
+---
 
-The system grows into a **multi-sided innovation marketplace** driven by network effects, gamification, and transparent validation metrics.
+## **3.1 Axis One: Comfortable Feeling (Emotional Trust + Ease of Participation)**
+
+A fundamental pillar of the platform is creating an environment where users feel:
+
+* **Safe, welcome, and valued**
+* **Emotionally comfortable sharing vulnerable early ideas**
+* **Encouraged to participate casually, without pressure**
+* **Free from complex onboarding or intimidating UX patterns**
+
+This axis drives the adoption of:
+
+* Minimalist UI that feels calm and effortless
+* Swipe-based micro-interactions that reduce cognitive load
+* Transparent flags and voting percentages to build trust
+* Visual cues that help users understand context without friction
+* Moderation layers that maintain a respectful environment
+* Insights that feel supportive rather than evaluative
+
+The goal is to ensure users associate the platform with a sense of **emotional ease, comfort, and low-friction creativity**, transforming idea-sharing from a stressful process into a natural habit.
+
+---
+
+## **3.2 Axis Two: Personalization & User-Liking Focus**
+
+The second major axis is **deep personalization**, ensuring the platform adapts to each user’s interests, behaviors, and curiosity patterns. The system continuously evolves to reflect what each individual *likes*, *values*, and *wants to explore*.
+
+This includes:
+
+* A “For U” feed that feels uniquely tailored
+* Adaptive recommendation algorithms based on voting patterns
+* Detection of preferred creators, company topics, and categories
+* Smart surfacing of ideas that match the user’s emotional or creative profile
+* Mode switching depending on whether the user prefers passive discovery or analytical engagement
+
+Personalization also drives the platform’s ambition to become the user’s:
+
+* **Trusted source of inspiration**
+* **Reflection of their creative identity**
+* **Guide for their taste evolution**
+
+This axis centers the user’s personal journey, ensuring the platform feels like *their place*, not just a generic feed.
+
+---
+
+## **3.3 Long-Term Vision: The Social Validation Network**
+
+Building on these two axes, the broader vision becomes an ecosystem where:
+
+* Users effortlessly browse idea feeds that match their preferences
+* Validation actions (swipes, votes, comments) become intuitive and frictionless
+* Founders gain clarity from high-quality signals generated organically
+* Companies run co-creation spaces with fans and users
+* Investors discover trends and validated opportunities early
+* Social mechanics (reactions, leaderboards, discussions) reinforce belonging
+* AI-driven insights provide structure without increasing complexity
+
+The ultimate ambition is to create a **multi-sided innovation marketplace** that feels:
+
+* Emotionally comfortable
+* Personally relevant
+* Creatively stimulating
+* Socially engaging
+* Analytically powerful
 
 ---
 
