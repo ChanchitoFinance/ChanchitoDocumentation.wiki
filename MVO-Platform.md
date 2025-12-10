@@ -545,7 +545,7 @@ This expanded version fits seamlessly into your **PROJECT SPECIFICATION DOCUMENT
 
 ---
 
-# **5.2 Core Functionalities (Expanded)**
+# **5.2 Core Functionalities**
 
 ---
 
