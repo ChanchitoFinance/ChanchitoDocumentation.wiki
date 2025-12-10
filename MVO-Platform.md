@@ -605,7 +605,7 @@ For users, team posts feel like interacting with real companies—much like Redd
 
 ---
 
-# **5.3 Engagement Systems (Expanded)**
+# **5.3 Engagement Systems**
 
 Engagement systems include reactions, comments, follows, and gamification elements such as badges, streaks, and levels. These features draw inspiration from TikTok’s engagement loops, Reddit karma, Duolingo streaks, and Discord leveling systems. Reactions give users instant ways to express sentiment, while comments and threads allow rich discussions. Following topics, creators, and companies personalizes the feed and helps users build a curated ecosystem around their interests. The design rewards participation without overwhelming or distracting from idea validation.
 
@@ -613,7 +613,7 @@ Gamification transforms the platform into a journey rather than a tool. Streaks 
 
 ---
 
-# **5.4 Moderation & Safety (Expanded)**
+# **5.4 Moderation & Safety**
 
 Moderation operates across three layers: **platform-wide**, **company-level**, and **user-level** preferences. Platform-wide moderation ensures safety and high-quality discourse, much like TikTok’s automated filters or Reddit’s global content rules. Company-level moderation allows organizations to manage their private spaces—deleting spam, pinning official responses, and organizing feedback—similarly to Facebook Groups or Slack channels. User-level preferences empower individuals to filter content they dislike, mute topics, or block specific users, reinforcing emotional comfort.
 
@@ -621,7 +621,7 @@ This multi-layered system emulates the modern safety architectures found in Disc
 
 ---
 
-# **5.5 Enterprise Spaces (Expanded)**
+# **5.5 Enterprise Spaces**
 
 Enterprise Spaces function as private or semi-private hubs for companies to engage employees, early adopters, or customer communities. These spaces include invite-only dialogues, structured feedback boards, internal idea competitions, and analytics dashboards—similar to how Notion Workspaces or Slack Enterprise Grid environments operate. Organizations can use these hubs to test product concepts, gather structured validation signals, run innovation sprints, or host beta testers directly within a controlled environment.
 
@@ -629,7 +629,7 @@ For participants, these spaces operate like branded communities—akin to Figma 
 
 ---
 
-# **5.6 Investor Discovery Tools (Expanded)**
+# **5.6 Investor Discovery Tools**
 
 Investor tools allow venture capitalists, angel investors, accelerators, and scouts to browse idea trends, filter by traction metrics, identify promising founders, and directly access high-performing ideas. This resembles Product Hunt’s investor leaderboard, Kickstarter’s trending projects, and LinkedIn Talent Insights. Investors can detect ideas with fast-growing validation curves or unusually high “I’d pay for it” rates, signaling potential product–market fit before the product even exists.
 
