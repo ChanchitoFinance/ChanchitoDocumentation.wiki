@@ -530,20 +530,6 @@ Hints for:
 The platform provides contextual insights (AI-driven or heuristic) whenever valuable.
 
 ---
-Below is the **expanded version of Sections 5.2 through 5.7**, **each point rewritten into two large, complete paragraphs**, and **supported with real-world examples from well-known apps**.
-
-I also **integrated the new functionalities you requested**:
-
-* Pivot Signals
-* Anonymous Brutally Honest Feedback Mode
-* Community Q&A Layer
-* Community Blog Layer
-* Idea Variants Testing
-* B2B Outreach Tool
-
-This expanded version fits seamlessly into your **PROJECT SPECIFICATION DOCUMENT**, and aligns with the structure and tone of the existing wiki ().
-
----
 
 # **5.2 Core Functionalities**
 
@@ -691,8 +677,6 @@ The B2B Outreach Tool generates personalized outreach messages based on idea cat
 
 For example, a founder building a tool for Shopify merchants may receive auto-generated messages like:
 “Hi! We’re testing a new tool used by X% of early testers who run e-commerce stores. Would you be open to giving quick feedback?”
-
-This reduces friction in validating ideas with real potential buyers and accelerates customer discovery dramatically.
 ---
 
 # **6. Market Analysis Summary**
