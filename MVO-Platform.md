@@ -465,21 +465,21 @@ Interactions:
 ### **5.1.1 Dual Feed Structure**
 
 **A. Explore Feed (TikTok/Tinder-like)**
-<img width="1080" height="1080" alt="image" src="https://github.com/user-attachments/assets/7c180adb-af1f-43f4-bdee-adba04854519" />
-
+<img width="1919" height="916" alt="Screenshot 2025-12-13 212647" src="https://github.com/user-attachments/assets/a3ca54f7-799c-4de7-9201-53442ff3381b" />
+* Includes personalized mix of categories, companies, and creators
 * Infinite vertical feed
-* Swipe right/left for fast validation
-* Scroll up for full detail
+* Swipes for fast validation
 * Leave comments, react, and share
 * Quick dopamine-driven participation
 
-**B. For U Feed (Facebook-like contextualized list)**
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/1b6201fb-763e-4476-91f1-a6c4c95cd8ff" />
+**B. For U Feed (Facebook, Epic Games-like contextualized list)**
+<img width="1896" height="904" alt="Screenshot 2025-12-13 212542" src="https://github.com/user-attachments/assets/ffaa7052-f2fb-4e49-a8be-251863a2d517" />
 
 * Shows all ideas the user interacted with
 * Includes personalized mix of categories, companies, and creators
 * Enables deeper analysis and thread engagement
-
+* Infinite vertical feed
+* Leave comments, react, and share
 ---
 
 ### **5.1.2 Notifications**
